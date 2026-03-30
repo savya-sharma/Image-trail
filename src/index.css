@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: apple-italic;
+    src: url(./fonts/AppleGaramond-Italic.ttf);
+}
+
+@font-face {
+    font-family: neue-light;
+    src: url(./fonts/NeueMachina-Light.otf);
+}
+
+@font-face {
+    font-family: neue-regular;
+    src: url(./fonts/NeueMachina-Regular.otf);
+}
+
+:root {
+    /* --color-primary: #000000; */
+    --color-secondary: black;
+}
+
+body {
+    background: var(--color-primary);
+    color: var(--color-secondary);
+    font-family: neue-regular;
+}
